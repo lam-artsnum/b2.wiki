@@ -31,6 +31,7 @@ Nous avons:
 
 ##Maintenant:   
 + Quelques rappels et questions concernant le dernier cours et rendus des exercices (Serveur/client, HTML, balisage et programmation, structure d'une page, FTP, Liens, liens relatifs et absolus, balises meta, Inspecteur, 3D, Dropbox)
++ [Vos adresses email](http://bit.ly/2luTyA3)
 + [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 + [Memo HTML](http://nokto.net/media/iut_2012_memo-html5.pdf)
 + Les commentaires!
