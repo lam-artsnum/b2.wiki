@@ -2,7 +2,7 @@
 
 Bonjour. Bienvenue sur cette page. L'adresse à retenir est **artsnum.weweb.be**.   
 "artsnum" est un sous domaine du domaine weweb.be.
-Cette URL (artsnum.weweb.be) est redirigée vers un serveur hébergé à cette adresse : **http://20c00a00a1.testurl.ws/**. Vous verrez donc l'adresse changer dans la barre d'adresse de votre navigateur.   
+Cette URL (artsnum.weweb.be) est redirigée vers un serveur hébergé à cette adresse : **https://github.com/lam-artsnum/b2/wiki/**. Vous verrez donc l'adresse changer dans la barre d'adresse de votre navigateur.   
 Vous trouverez de plus amples informations sur les URLs, domaines et sous-domaines sur [cette page](http://www.20thingsilearned.com/fr-FR/url/3) (+ pages suivantes).
 
 Lisez-le en entier. ça en vaut la peine.  
