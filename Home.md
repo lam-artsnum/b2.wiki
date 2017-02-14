@@ -87,11 +87,3 @@ Votre page doit comporter les balises suivantes:
 + Un bouton (qui ne sert à rien)
 + Une citation
 + Un tableau
-
-#### todo
-
-+ On commence un ensemble de pages html reliée entre elles sans savoir vers où on va..
-+ + Utilisez background et color.
-+ css gradient generator
-+ Vous pouvez copier, répéter, déformer.
-+ Construire une page avec 3 liens cachés
