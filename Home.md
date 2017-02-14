@@ -73,7 +73,7 @@ Nous avons:
 #Exercice
 
 Créez une deuxième page que vous liez à la première. Insérez une image provenant du web (lien absolu) et une autre que vous hébergez dans un dossier "Images" (lien relatif).  
-Votre page doit comporter les balises suivantes: 
+Votre page doit comporter, au minimum, les balises suivantes: 
 
 + Un titre
 + Un sous-titre
@@ -84,6 +84,8 @@ Votre page doit comporter les balises suivantes:
 + Images
 + strong, em
 + Plusieurs éléments de formulaires (facultatif)
-+ Un bouton (qui ne sert à rien)
++ Un bouton (button)qui ne sert à rien.
 + Une citation
 + Un tableau
+
+Vos deux pages doivent être enregistrées dans un dossier (à déposer dans votre dossier Dropbox AVANT le prochain cours), comprenant lui-même un autre dossier "images" dans lequel vous enregistrerez vos images.
