@@ -20,3 +20,6 @@ Votre page doit comporter, au minimum, les balises suivantes:
 + Un tableau
 
 Vos deux pages doivent être enregistrées dans un dossier (à déposer dans votre dossier Dropbox AVANT le prochain cours), comprenant lui-même un autre dossier "images" dans lequel vous enregistrerez vos images.
+
+##Troisième exercice
+Créez un compte chez Hostinger
