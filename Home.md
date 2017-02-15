@@ -9,7 +9,7 @@ Lisez-le en entier. ça en vaut la peine.
 
 ![Clients-serveurs](http://www.puce-et-media.com/wp-content/uploads/presentation-et-introduction-aux-technologies-serveur/clientServeur_Pers.gif)
 
-##Avant:   
+Vu au cours.   
 + Objectifs du cours
 + Navigateurs, serveurs, clients..
 + Internet et World Wide Web, [origines](https://www.youtube.com/watch?v=8LFifvd1Rsk)
@@ -33,17 +33,11 @@ Nous avons:
 + Inspecté le code d'un site en ligne à l'aide de l'inspecteur
 + Créé plusieurs pages complètes (avec un nombre significatif de balises différentes et un contenu conséquent), liées entre elles.
 
-##Maintenant:   
+##16 & 17 février   
 
 + [Vos adresses email](http://bit.ly/2luTyA3)
-
-
 + Les [formulaires](http://nokto.net/media/iut_2012_memo-html5.pdf) (radio, etc..)
-
 + URL suspectes p46 > http://www.20thingsilearned.com/
-
-##Après
-
 + Présences, Dropbox, remises
 + FTP: mise en ligne (principes de base), [FileZilla](https://filezilla-project.org/)
 + [Hostinger](https://www.hostinger.fr/)
