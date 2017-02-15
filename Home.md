@@ -22,32 +22,37 @@ Lisez-le en entier. ça en vaut la peine.
 + Chemins relatifs et absolus (revoir)
 + Upload, download
 + [L'inspecteur web de Firefox](https://developer.mozilla.org/fr/docs/Outils/Inspecteur) (ou autres outils pour développeurs..)
-+ FTP: mise en ligne (principes de base), [FileZilla](https://filezilla-project.org/)
++ Les commentaires!
++ Balises paires, orphelines et universelles + permissivité HTML
++ Insertion d'images
++ Lorem Ipsum
 
 Nous avons:  
 
 + Créé notre première page HTML
 + Inspecté le code d'un site en ligne à l'aide de l'inspecteur
++ Créé plusieurs pages complètes (avec un nombre significatif de balises différentes et un contenu conséquent), liées entre elles.
 
 ##Maintenant:   
-+ Quelques rappels et questions concernant le dernier cours et rendus des exercices (Serveur/client, HTML, balisage et programmation, structure d'une page, FTP, Liens, liens relatifs et absolus, balises meta, Inspecteur, 3D, Dropbox)
+
 + [Vos adresses email](http://bit.ly/2luTyA3)
-+ [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-+ [Memo HTML](http://nokto.net/media/iut_2012_memo-html5.pdf)
-+ Les commentaires!
-+ Balises paires, orphelines et universelles + permissivité HTML
-+ inline et block
-+ Insertion d'images
+
+
 + Les [formulaires](http://nokto.net/media/iut_2012_memo-html5.pdf) (radio, etc..)
-+ Lorem Ipsum
+
 + URL suspectes p46 > http://www.20thingsilearned.com/
-+ Le principe de CSS
-+ Classes et identifiants
-+ Le modèle de boîte
-+ Transfert FTP
 
 ##Après
 
++ Présences, Dropbox, remises
++ FTP: mise en ligne (principes de base), [FileZilla](https://filezilla-project.org/)
++ [Hostinger](https://www.hostinger.fr/)
++ Le principe de CSS
++ Classes et identifiants
++ Inline, block (et none)
++ Le modèle de boîte
++ Le flux de la page
++ Transfert FTP
 + Box-sizing: border-box;
 + [CSS bases](http://lesliefranke.com/files/reference/csscheatsheet.html )
 
@@ -60,6 +65,8 @@ Nous avons:
 + Alexei Shulgin, [Form Art](http://anthology.rhizome.org/form-art)
 
 #Autres ressources
++ [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
++ [Memo HTML](http://nokto.net/media/iut_2012_memo-html5.pdf)
 + http://www.20thingsilearned.com/fr-FR
 + http://www.evolutionoftheweb.com/
 + http://www.camilleroux.com/2008/07/21/histoire-et-avenir-du-web-ebook-pdf/
