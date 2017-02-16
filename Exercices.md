@@ -2,7 +2,7 @@
 Créez une première page HTML, avec au minimum 5 balises différentes.
 Portez une attention particulière à la structure de la page (entête, balises meta, body..) et à votre syntaxe (ouverture et fermeture des balises)
 
-## Deuxième exercice
+## Deuxième exercice (pour le 16 ou 17 février)
 Créez une deuxième page que vous liez à la première. Insérez une image provenant du web (lien absolu) et une autre que vous hébergez dans un dossier "Images" (lien relatif).
 Votre page doit comporter, au minimum, les balises suivantes: 
 
@@ -21,5 +21,9 @@ Votre page doit comporter, au minimum, les balises suivantes:
 
 Vos deux pages doivent être enregistrées dans un dossier (à déposer dans votre dossier Dropbox AVANT le prochain cours), comprenant lui-même un autre dossier "images" dans lequel vous enregistrerez vos images.
 
-##Troisième exercice
-Créez un compte chez Hostinger
+##Troisième exercice (pour le 23 ou 24 février)
++ Créez un compte chez Hostinger (gratuit).
++ Créez un sous-domaine dans l'interface (gratuit).
++ Uploadez (téléversez), via FileZilla par exemple, vos fichiers html (minimum les deux fichiers qui ont déjà été réalisés).
++ Communiquez d'adresse web (URL) où nous pouvons accéder votre site en l'inscrivant dans [ce fichier](https://docs.google.com/spreadsheets/d/1_vqkQIzty9NDfO03jT2oZ5g2Ejve8UYvAr9Z78yUJgQ/edit#gid=0) si vous êtes en gravure ou photo, ou [ce fichier](https://docs.google.com/spreadsheets/d/1NiqsKnNKdlhhuagwHrSZjlxEC7RFtWtBvDVmQENnF7g/edit#gid=0) si vous êtes en Espace urbain ou Architecture d'intérieur.
++ Vérifiez vos liens (entre vos pages) et l'accessibilité de votre 'site': testez!!
