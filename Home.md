@@ -70,23 +70,3 @@ Nous avons:
 + http://www.steaw-webdesign.com/css/1-tango.html
 + http://leaverou.github.com/animatable/
 + Cory Arcangel @WrknOnMyNovel
-
-#Exercice
-
-Créez une deuxième page que vous liez à la première. Insérez une image provenant du web (lien absolu) et une autre que vous hébergez dans un dossier "Images" (lien relatif).  
-Votre page doit comporter, au minimum, les balises suivantes: 
-
-+ Un titre
-+ Un sous-titre
-+ Un menu (liste à puces) avec au moins deux liens (vos deux pages)
-+ Paragraphe
-+ Titres
-+ Liens (aussi vers une nouvelle fenêtre)
-+ Images
-+ strong, em
-+ Plusieurs éléments de formulaires (facultatif)
-+ Un bouton (button)qui ne sert à rien.
-+ Une citation
-+ Un tableau
-
-Vos deux pages doivent être enregistrées dans un dossier (à déposer dans votre dossier Dropbox AVANT le prochain cours), comprenant lui-même un autre dossier "images" dans lequel vous enregistrerez vos images.
