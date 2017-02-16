@@ -47,6 +47,8 @@ Nous avons:
 + Le modèle de boîte
 + Le flux de la page
 + Box-sizing: border-box;
++ Règles de base
++ Google Fonts
 + [CSS bases](http://lesliefranke.com/files/reference/csscheatsheet.html )
 + Grilles et frameworks
 
