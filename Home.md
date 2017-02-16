@@ -46,9 +46,9 @@ Nous avons:
 + Inline, block (et none)
 + Le modèle de boîte
 + Le flux de la page
-+ Transfert FTP
 + Box-sizing: border-box;
 + [CSS bases](http://lesliefranke.com/files/reference/csscheatsheet.html )
++ Grilles et frameworks
 
 #Art
 
