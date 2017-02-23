@@ -46,6 +46,7 @@ Nous avons:
 + [Règles](http://bit.ly/2lNqOq2) et propriétés, de quoi parle-t-on?
 + Combiner des propriétés (Ex: padding, background..)
 + Classes et identifiants
++ Cibler un élément: [la syntaxe](https://css-tricks.com/wp-content/classplusid.png)
 + Inline, block (et none)
 + Le modèle de boîte
 + Box-sizing: border-box;
@@ -60,6 +61,7 @@ Nous avons:
 + Grilles et frameworks
 
 ![Le modèle de boîte CSS](https://stuyhsdesign.files.wordpress.com/2015/10/box-model.png)
+![Cibler un élément](https://css-tricks.com/wp-content/classplusid.png)
 
 A venir:
 + + Les [formulaires](http://nokto.net/media/iut_2012_memo-html5.pdf) (radio, etc..)
