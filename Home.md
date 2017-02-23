@@ -59,6 +59,8 @@ Nous avons:
 + [CSS bases](http://lesliefranke.com/files/reference/csscheatsheet.html )
 + Grilles et frameworks
 
+![Le modèle de boîte CSS](https://stuyhsdesign.files.wordpress.com/2015/10/box-model.png)
+
 A venir:
 + + Les [formulaires](http://nokto.net/media/iut_2012_memo-html5.pdf) (radio, etc..)
 
