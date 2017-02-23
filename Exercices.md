@@ -30,7 +30,7 @@ Vos deux pages doivent être enregistrées dans un dossier (à déposer dans vot
 
 ##Quatrième exercice (pour le 2 ou 3 mars)
 + Récupérez le code de [CSS Zen Garden](http://www.csszengarden.com/), à l'aide de votre inspecteur web favori par exemple..
-+ Créer une nouvelle mise en forme à l'aide de propriétés CSS vues au cours et d'autres découvertes par vous-même, en fonction de vos besoins.
-+ Mettez vos fichiers en ligne et envoyez-moi l'adresse
++ Créez une nouvelle mise en forme à l'aide de propriétés CSS vues au cours et d'autres découvertes par vous-même, en fonction de vos besoins.
++ Mettez vos fichiers en ligne et communiquez-moi l'adresse dans [ce fichier](https://docs.google.com/spreadsheets/d/1_vqkQIzty9NDfO03jT2oZ5g2Ejve8UYvAr9Z78yUJgQ/edit#gid=0) si vous êtes en gravure ou photo, ou [ce fichier](https://docs.google.com/spreadsheets/d/1NiqsKnNKdlhhuagwHrSZjlxEC7RFtWtBvDVmQENnF7g/edit#gid=0) si vous êtes en Espace urbain ou Architecture d'intérieur.
 + Ces exercices permettront d'identifier des besoins clairs en matière de mise en forme et serviront de base à la poursuite du cours.
-+ Cet exercice évalue votre capacité à trouver des solutions à des problèmes posés, avec les quelques d'outils vus au cours.
++ Cet exercice évalue votre capacité à trouver des solutions à des problèmes posés, avec les quelques outils vus au cours.
