@@ -75,6 +75,7 @@ A venir:
 + Rafael Rozendaal, [Falling Falling](http://www.fallingfalling.com/), [RRFood](https://twitter.com/rrfood), [Midnight moment](http://www.newrafael.com/times-square-midnight-moment/)
 + Les artistes qui utilisent le contexte du web
 + Alexei Shulgin, [Form Art](http://anthology.rhizome.org/form-art)
++ [Jan Robert Leegte](http://www.leegte.org/)
 
 #Autres ressources
 + [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
