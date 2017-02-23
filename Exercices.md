@@ -21,18 +21,18 @@ Votre page doit comporter, au minimum, les balises suivantes:
 
 Vos deux pages doivent être enregistrées dans un dossier (à déposer dans votre dossier Dropbox AVANT le prochain cours), comprenant lui-même un autre dossier "images" dans lequel vous enregistrerez vos images.
 
-##Troisième exercice (pour le 23 ou 24 février*)
+##Troisième exercice (pour le 23 ou 24 février [^1])
 + Créez un compte chez Hostinger (gratuit).
 + Créez un sous-domaine dans l'interface (gratuit).
 + Uploadez (téléversez), via FileZilla par exemple, vos fichiers html (minimum les deux fichiers qui ont déjà été réalisés).
 + Communiquez d'adresse web (URL) où nous pouvons accéder votre site en l'inscrivant dans [ce fichier](https://docs.google.com/spreadsheets/d/1_vqkQIzty9NDfO03jT2oZ5g2Ejve8UYvAr9Z78yUJgQ/edit#gid=0) si vous êtes en gravure ou photo, ou [ce fichier](https://docs.google.com/spreadsheets/d/1NiqsKnNKdlhhuagwHrSZjlxEC7RFtWtBvDVmQENnF7g/edit#gid=0) si vous êtes en Espace urbain ou Architecture d'intérieur.
 + Vérifiez vos liens (entre vos pages) et l'accessibilité de votre 'site': testez!!
 
-##Quatrième exercice (pour le 2 ou 3 mars*)
+##Quatrième exercice (pour le 2 ou 3 mars)
 + Récupérez le code de CSS Zen Garden
 + Créer une nouvelle mise en forme à l'aide de propriétés CSS que vous découvrez par vous-même
 + Mettez vos fichiers en ligne et envoyez-moi l'adresse
 + Ces exercices permettront d'identifier des besoins clairs en matière de mise en forme et serviront de base à la poursuite du cours.
 + Cet exercice évalue votre capacité à trouver des solutions à des problèmes posés, avec les quelques d'outils vus au cours.
 
-* en fonction du jour de votre cours
+[^1]: Test, [Link](https://google.com).
