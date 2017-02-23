@@ -26,6 +26,9 @@ Vu au cours.
 + Balises paires, orphelines et universelles + permissivité HTML
 + Insertion d'images
 + Lorem Ipsum
++ FTP: mise en ligne (principes de base), [FileZilla](https://filezilla-project.org/)
++ [Hostinger](https://www.hostinger.fr/)
++ URL suspectes p46 > http://www.20thingsilearned.com/
 
 Nous avons:  
 
@@ -38,17 +41,19 @@ Nous avons:
 
 + [Vos adresses email](http://bit.ly/2luTyA3)
 + Les [formulaires](http://nokto.net/media/iut_2012_memo-html5.pdf) (radio, etc..)
-+ URL suspectes p46 > http://www.20thingsilearned.com/
+
 + Présences, Dropbox, remises
-+ FTP: mise en ligne (principes de base), [FileZilla](https://filezilla-project.org/)
-+ [Hostinger](https://www.hostinger.fr/)
 + Le principe de CSS
++ Règles et propriétés, de quoi parle-t-on?
 + Classes et identifiants
 + Inline, block (et none)
 + Le modèle de boîte
-+ Le flux de la page
 + Box-sizing: border-box;
-+ Règles de base
++ Propriétés de base
++ XR6: 
++ Le flux de la page
++ Positionnements CSS
++ FlexBox, le futur a déjà commencé
 + Google Fonts
 + [CSS bases](http://lesliefranke.com/files/reference/csscheatsheet.html )
 + Grilles et frameworks
