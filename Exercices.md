@@ -29,7 +29,7 @@ Vos deux pages doivent être enregistrées dans un dossier (à déposer dans vot
 + Vérifiez vos liens (entre vos pages) et l'accessibilité de votre 'site': testez!!
 
 ##Quatrième exercice (pour le 2 ou 3 mars)
-+ Récupérez le code de [CSS Zen Garden](http://www.csszengarden.com/)
++ Récupérez le code de [CSS Zen Garden](http://www.csszengarden.com/), à l'aide de votre inspecteur web favori par exemple..
 + Créer une nouvelle mise en forme à l'aide de propriétés CSS vues au cours et d'autres découvertes par vous-même, en fonction de vos besoins.
 + Mettez vos fichiers en ligne et envoyez-moi l'adresse
 + Ces exercices permettront d'identifier des besoins clairs en matière de mise en forme et serviront de base à la poursuite du cours.
