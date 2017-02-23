@@ -42,7 +42,7 @@ Nous avons:
 ![Anatomie d'une règle CSS](http://dabrook.org/assets/images/uploads/Basic-Anatomy-of-a-CSS-Rule1.png)
 
 + Présences, Dropbox, remises
-+ Le principe de CSS
++ Le principe de CSS, [CSS Zen Garden](http://www.csszengarden.com/)
 + Règles et propriétés, de quoi parle-t-on?
 + Classes et identifiants
 + Inline, block (et none)
