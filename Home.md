@@ -22,7 +22,7 @@ Vu au cours.
 + Chemins relatifs et absolus (revoir)
 + Upload, download
 + [L'inspecteur web de Firefox](https://developer.mozilla.org/fr/docs/Outils/Inspecteur) (ou autres outils pour développeurs..)
-+ Les commentaires!
++ Les commentaires
 + Balises paires, orphelines et universelles + permissivité HTML
 + Insertion d'images
 + Lorem Ipsum
@@ -32,6 +32,7 @@ Nous avons:
 + Créé notre première page HTML
 + Inspecté le code d'un site en ligne à l'aide de l'inspecteur
 + Créé plusieurs pages complètes (avec un nombre significatif de balises différentes et un contenu conséquent), liées entre elles.
++ Souscrit à un hébergement web sur lequel nous avons uploadé nos pages à l'aide d'un client FTP (FileZilla) que nous avons installé sur nos machines.
 
 ##16 & 17 février   
 
