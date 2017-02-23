@@ -21,7 +21,7 @@ Votre page doit comporter, au minimum, les balises suivantes:
 
 Vos deux pages doivent être enregistrées dans un dossier (à déposer dans votre dossier Dropbox AVANT le prochain cours), comprenant lui-même un autre dossier "images" dans lequel vous enregistrerez vos images.
 
-##Troisième exercice (pour le 23 ou 24 février [^1])
+##Troisième exercice (pour le 23 ou 24 février)
 + Créez un compte chez Hostinger (gratuit).
 + Créez un sous-domaine dans l'interface (gratuit).
 + Uploadez (téléversez), via FileZilla par exemple, vos fichiers html (minimum les deux fichiers qui ont déjà été réalisés).
@@ -34,5 +34,3 @@ Vos deux pages doivent être enregistrées dans un dossier (à déposer dans vot
 + Mettez vos fichiers en ligne et envoyez-moi l'adresse
 + Ces exercices permettront d'identifier des besoins clairs en matière de mise en forme et serviront de base à la poursuite du cours.
 + Cet exercice évalue votre capacité à trouver des solutions à des problèmes posés, avec les quelques d'outils vus au cours.
-
-[^1]: Test, [Link](https://google.com).
