@@ -44,7 +44,7 @@ Nous avons:
 > Use classes for styling. Don't use ids
 
 + Présences, Dropbox, remises
-+ Le principe de CSS, [CSS Zen Garden](http://www.csszengarden.com/)
++ [Le principe de CSS](http://curlybraces.be/wiki/Ressources::CSS), [CSS Zen Garden](http://www.csszengarden.com/)
 + [Règles](http://bit.ly/2lNqOq2) et propriétés, de quoi parle-t-on?
 + Combiner des propriétés (Ex: padding, background..)
 + Classes et identifiants
