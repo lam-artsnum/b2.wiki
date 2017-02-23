@@ -41,7 +41,7 @@ Nous avons:
 
 ![Anatomie d'une règle CSS](http://dabrook.org/assets/images/uploads/Basic-Anatomy-of-a-CSS-Rule1.png)
 
--- Use classes for styling. Don't use ids
+> Use classes for styling. Don't use ids
 
 + Présences, Dropbox, remises
 + Le principe de CSS, [CSS Zen Garden](http://www.csszengarden.com/)
