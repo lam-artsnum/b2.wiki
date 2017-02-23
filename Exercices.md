@@ -30,7 +30,7 @@ Vos deux pages doivent être enregistrées dans un dossier (à déposer dans vot
 
 ##Quatrième exercice (pour le 2 ou 3 mars)
 + Récupérez le code de CSS Zen Garden
-+ Créer une nouvelle mise en forme à l'aide de propriétés CSS que vous découvrez par vous-même
++ Créer une nouvelle mise en forme à l'aide de propriétés CSS vues au cours et d'autres découvertes par vous-même, en fonction de vos besoins.
 + Mettez vos fichiers en ligne et envoyez-moi l'adresse
 + Ces exercices permettront d'identifier des besoins clairs en matière de mise en forme et serviront de base à la poursuite du cours.
 + Cet exercice évalue votre capacité à trouver des solutions à des problèmes posés, avec les quelques d'outils vus au cours.
