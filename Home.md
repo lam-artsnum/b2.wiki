@@ -49,7 +49,7 @@ Nous avons:
 + Inline, block (et none)
 + Le modèle de boîte
 + Box-sizing: border-box;
-+ Propriétés de base
++ [Propriétés de base](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3/memento-des-proprietes-css)
 + XR6: 
 + Le flux de la page
 + Positionnements CSS
