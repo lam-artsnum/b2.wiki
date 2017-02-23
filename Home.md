@@ -37,10 +37,9 @@ Nous avons:
 + Créé plusieurs pages complètes (avec un nombre significatif de balises différentes et un contenu conséquent), liées entre elles.
 + Souscrit à un hébergement web sur lequel nous avons uploadé nos pages à l'aide d'un client FTP (FileZilla) que nous avons installé sur nos machines.
 
-##16 & 17 février   
+##23 & 24 février   
 
-+ [Vos adresses email](http://bit.ly/2luTyA3)
-+ Les [formulaires](http://nokto.net/media/iut_2012_memo-html5.pdf) (radio, etc..)
+![Anatomie d'une règle CSS](http://dabrook.org/assets/images/uploads/Basic-Anatomy-of-a-CSS-Rule1.png)
 
 + Présences, Dropbox, remises
 + Le principe de CSS
@@ -57,6 +56,9 @@ Nous avons:
 + Google Fonts
 + [CSS bases](http://lesliefranke.com/files/reference/csscheatsheet.html )
 + Grilles et frameworks
+
+A venir:
++ + Les [formulaires](http://nokto.net/media/iut_2012_memo-html5.pdf) (radio, etc..)
 
 #Art
 
