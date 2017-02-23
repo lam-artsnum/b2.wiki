@@ -54,6 +54,7 @@ Nous avons:
 + Le flux de la page
 + Positionnements CSS
 + FlexBox, le futur a déjà commencé
++ [Les animations](http://leaverou.github.io/animatable/)
 + Google Fonts
 + [CSS bases](http://lesliefranke.com/files/reference/csscheatsheet.html )
 + Grilles et frameworks
