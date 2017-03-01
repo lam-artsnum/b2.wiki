@@ -36,6 +36,7 @@ Nous avons:
 + Inspecté le code d'un site en ligne à l'aide de l'inspecteur
 + Créé plusieurs pages complètes (avec un nombre significatif de balises différentes et un contenu conséquent), liées entre elles.
 + Souscrit à un hébergement web sur lequel nous avons uploadé nos pages à l'aide d'un client FTP (FileZilla) que nous avons installé sur nos machines.
++ Mis en forme un document HTML ([CSS Zen Garden](http://www.csszengarden.com/)) à l'aide de CSS, via une feuille de styles externe, liée à notre document.
 
 ##23 & 24 février   
 
