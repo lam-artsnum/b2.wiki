@@ -8,8 +8,10 @@ CSS = Cascade Style Sheets = Feuilles de styles en cascade
 
 + Anatomie d'une règle CSS: Règle, déclaration, propriété, valeur
 + Cibler: principes de base
++ Qu'est-ce qu'une classe
 
 #Nous allons voir:
++ Retour sur les classes et identifiants
 + Cibler : en détail
 + Le modèle de boîte
 + La positionnement: la base
