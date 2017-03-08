@@ -24,6 +24,7 @@ Vu au cours.
 + FTP: mise en ligne (principes de base), [FileZilla](https://filezilla-project.org/)
 + [Hostinger](https://www.hostinger.fr/)
 + URL suspectes p46 > http://www.20thingsilearned.com/
++ Les [formulaires](http://nokto.net/media/iut_2012_memo-html5.pdf) (radio, etc..)
 
 Nous avons:  
 
@@ -32,7 +33,6 @@ Nous avons:
 + Créé plusieurs pages complètes (avec un nombre significatif de balises différentes et un contenu conséquent), liées entre elles.
 + Souscrit à un hébergement web sur lequel nous avons uploadé nos pages à l'aide d'un client FTP (FileZilla) que nous avons installé sur nos machines.
 + Mis en forme un document HTML ([CSS Zen Garden](http://www.csszengarden.com/)) à l'aide de CSS, via une feuille de styles externe, liée à notre document.
++ Compris comment cibler des éléments HTML avec CSS, à l'aide de classes 
 
 
-A venir:
-+ + Les [formulaires](http://nokto.net/media/iut_2012_memo-html5.pdf) (radio, etc..)
