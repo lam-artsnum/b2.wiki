@@ -41,4 +41,8 @@ A voir éventuellement:
 + Expérimenté le fonctionnement de Flexbox, nouvelle manière de positionner avec CSS (à partir d'IE11 + navigateurs récents)
 + Evoqué les grands principes de Bootstrap et de WordPress 
 
+## Nous allons:
 
++ Créer une page web basée sur le frameWork Bootstrap (4?) et utiliser les classes de bs pour la structurer.
++ Installer un serveur local
++ Télécharger, installer et configurer Wordpress
