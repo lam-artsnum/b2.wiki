@@ -4,7 +4,7 @@ Vous trouverez de plus amples informations sur les URLs, domaines et sous-domain
 
 ![Clients-serveurs](http://www.puce-et-media.com/wp-content/uploads/presentation-et-introduction-aux-technologies-serveur/clientServeur_Pers.gif)
 
-#### Vu au cours:
+## Vu au cours:
    
 + Objectifs du cours
 + Navigateurs, serveurs, clients..
@@ -29,7 +29,7 @@ Vous trouverez de plus amples informations sur les URLs, domaines et sous-domain
 A voir éventuellement:
 + Les [formulaires](http://nokto.net/media/iut_2012_memo-html5.pdf) (radio, etc..)
 
-#### Nous avons:  
+## Nous avons:  
 
 + Créé notre première page HTML
 + Inspecté le code d'un site en ligne à l'aide de l'inspecteur
