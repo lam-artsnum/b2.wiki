@@ -1,10 +1,11 @@
-#artsnum.weweb.be
+# artsnum.weweb.be
 
 Vous trouverez de plus amples informations sur les URLs, domaines et sous-domaines sur [cette page](http://www.20thingsilearned.com/fr-FR/url/3) (+ pages suivantes). Lisez-le en entier. ça en vaut la peine.  
 
 ![Clients-serveurs](http://www.puce-et-media.com/wp-content/uploads/presentation-et-introduction-aux-technologies-serveur/clientServeur_Pers.gif)
 
-Vu au cours.   
+#### Vu au cours:
+   
 + Objectifs du cours
 + Navigateurs, serveurs, clients..
 + Internet et World Wide Web, [origines](https://www.youtube.com/watch?v=8LFifvd1Rsk)
@@ -28,7 +29,7 @@ Vu au cours.
 A voir éventuellement:
 + Les [formulaires](http://nokto.net/media/iut_2012_memo-html5.pdf) (radio, etc..)
 
-Nous avons:  
+#### Nous avons:  
 
 + Créé notre première page HTML
 + Inspecté le code d'un site en ligne à l'aide de l'inspecteur
