@@ -24,6 +24,8 @@ Vu au cours.
 + FTP: mise en ligne (principes de base), [FileZilla](https://filezilla-project.org/)
 + [Hostinger](https://www.hostinger.fr/)
 + URL suspectes p46 > http://www.20thingsilearned.com/
+
+A voir éventuellement:
 + Les [formulaires](http://nokto.net/media/iut_2012_memo-html5.pdf) (radio, etc..)
 
 Nous avons:  
@@ -31,8 +33,11 @@ Nous avons:
 + Créé notre première page HTML
 + Inspecté le code d'un site en ligne à l'aide de l'inspecteur
 + Créé plusieurs pages complètes (avec un nombre significatif de balises différentes et un contenu conséquent), liées entre elles.
-+ Souscrit à un hébergement web sur lequel nous avons uploadé nos pages à l'aide d'un client FTP (FileZilla) que nous avons installé sur nos machines.
++ Souscrit à un hébergement web sur lequel nous avons uploadé nos pages à l'aide d'un client FTP (FileZilla) que nous avons installé sur nos machines. **(REVOIR)**
 + Mis en forme un document HTML ([CSS Zen Garden](http://www.csszengarden.com/)) à l'aide de CSS, via une feuille de styles externe, liée à notre document.
-+ Compris comment cibler des éléments HTML avec CSS, à l'aide de classes 
++ Compris comment cibler des éléments HTML avec CSS, à l'aide de classes
++ Vu comment positionner les différents éléments à l'aide des positionnements classiques CSS (relative, absolute, fixed, floats...) 
++ Expérimenté le fonctionnement de Flexbox, nouvelle manière de positionner avec CSS (à partir d'IE11 + navigateurs récents)
++ Evoqué les grands principes de Bootstrap et de WordPress 
 
 
