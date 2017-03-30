@@ -39,10 +39,13 @@ A voir éventuellement:
 + Compris comment cibler des éléments HTML avec CSS, à l'aide de classes
 + Vu comment positionner les différents éléments à l'aide des positionnements classiques CSS (relative, absolute, fixed, floats...) 
 + Expérimenté le fonctionnement de Flexbox, nouvelle manière de positionner avec CSS (à partir d'IE11 + navigateurs récents)
-+ Evoqué les grands principes de Bootstrap et de WordPress 
++ Evoqué les grands principes de Bootstrap et de WordPress
++ Créé une mise en page simple, mais flexible et adaptée aux périphériques mobiles, à l'aide de Flexbox. 
 
 ## Nous allons:
 
-+ Créer une page web basée sur le frameWork Bootstrap (4?) et utiliser les classes de bs pour la structurer.
++ (Créer une page web basée sur le frameWork Bootstrap et utiliser les classes de bs pour la structurer).
 + Installer un serveur local
 + Télécharger, installer et configurer Wordpress
++ Rechercher et installer un thème
++ Thèmes Wordpress: petit regard sous le capot
