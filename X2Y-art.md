@@ -19,7 +19,8 @@ One and three chairs
 ## Remise
 + Le 13 juin, remises individuelles aux horaires qui vous seront communiqués sur cette même page.
 
-## Autres liens
+## Liens
++ Liste des liens présentés par Serge lors de sa présentation au cours: http://www.digitalab.be/references-de-la-presentation-du-travail-x2y-art-traduction/
 + https://www.youtube.com/watch?v=71hNl_skTZQ
 + https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9graphe_Chappe
 + http://bit.ly/2qu2fkh
