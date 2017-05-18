@@ -1,9 +1,8 @@
 ## Code et traduction
 Encoder/décoder/interpréter
 Input/Output (Scanner > logiciel > imprimante)
-One and three chairs
-## Cadre
-+ Ce travail clôture vos deux premières années en Arts numériques.
+
+![](https://uploads4.wikiart.org/images/joseph-kosuth/one-and-three-chairs.jpg)
 
 ## Objectifs
 + Réaliser un projet artistique basé sur un processus de traduction (d'encodage et de décodage) imaginé par vous-même.
