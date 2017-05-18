@@ -24,3 +24,9 @@ Input/Output (Scanner > logiciel > imprimante)
 + https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9graphe_Chappe
 + http://bit.ly/2qu2fkh
 + http://bit.ly/2q0VnLr
+
+D'autres:
+
++ https://www.youtube.com/watch?v=71hNl_skTZQ (Ligeti, Artikulation)
++ http://bit.ly/2pVSGaF (Wolfli)
++ http://www.dailymotion.com/video/x1z10g9_michel-paysant-dessiner-avec-les-yeux_creation (Michel Paysant)
