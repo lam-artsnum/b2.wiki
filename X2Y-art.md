@@ -10,10 +10,12 @@ Input/Output (Scanner > logiciel > imprimante)
 + Votre "résultat" (output) doit être numérique. Le type de format/document/système numérique utilisé est laissé à votre libre appréciation.
 
 ## Délivrables
-+ Vos données(input) 
-+ la "machine à traduire"
++ Vos données(input)
++ la "machine à traduire", ou le principe permettant de reproduire cette traduction (documentation fournie et détaillée)
 + Le résultat de ce processus(output) > Doit être numérique.
 + Un texte explicatif décrivant le processus de traduction, son fonctionnement et lui donnant du sens.
+
+**NOTE:** Ce qui est remis devrait donc permettre une reproductibilité du processus. Soit via un "appareil", soit un logiciel (script), soit une documentation explicitant ce processus.
 
 ## Remise
 + Le 13 juin, remises individuelles aux horaires qui vous seront communiqués sur cette même page.
